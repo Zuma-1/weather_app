@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="./bootstrap.min.css" />
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <link rel="stylesheet" href="./master.css" />
+  </head>
+  <body>
+    <nav>
+      <div
+        class="container-lg flex-lg-row flex-column row-gap-4 row-gap-lg-0 d-flex align-items-center justify-content-lg-between justify-content-center">
+        <a href="" class="d-flex align-items-center column-gap-2"
+          ><img src="./weather image/imgi_1_logo@2x.png " alt="" />
+          <p class="text-white mb-0">
+            <span class="text-white fw-bold">Weather</span> <br />
+            <span class="text-secondary fw-semibold fs-6"
+              >tagline goes here</span
+            >
+          </p></a
+        >
+
+        <ul
+          class="d-flex align-items-center flex-lg-row flex-column justify-content-center list-unstyled justify-content-lg-end column-gap-lg-3 row-gap-4 row-gap-lg-0">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#livecameras">Live Cameras</a></li>
+          <li><a href="#photos">Photos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section id="home">
+      <div class="container-md">
+        <div class="up-input w-100">
+          <input
+            id="city"
+            class="w-75 d-block"
+            type="text"
+            placeholder="Find Your Location...." />
+          <button id="findBtn">Find</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="data" id="data">
+      <div class="container-lg">
+        <div class="row g-0 gy-lg-0 gy-3">
+          <div class="todayTemp col-md-4">
+            <div class="todayTempHeader">
+              <p id="dayInToday">Wednesday</p>
+              <p id="dateInToday">2025-09-10</p>
+            </div>
+            <div class="todayTempBody">
+              <h2 id="cityName">Cairo</h2>
+              <h4 id="region">Al Qahirah</h4>
+              <h1 id="temp_c">25.3°C</h1>
+              <img id="imageCurrent" src="./weather image/imgi_2_116.png" alt="" />
+              <p id="text">Sunny</p>
+              <div class="footerOfBody">
+                <p>
+                  <img
+                    src="./weather image/imgi_3_icon-umberella.png"
+                    alt="" /><span id="percentage">25%</span>
+                </p>
+                <p>
+                  <img
+                    src="./weather image/imgi_4_icon-wind.png"
+                    alt="" /><span id="vis_km">18km/h</span>
+                </p>
+                <p>
+                  <img src="weather image/imgi_5_icon-compass.png" alt="" /><span id="wind_dir">East</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="secondTemp col-md-4">
+              <div class="secondTempHeader">
+              <p id="secondDay">Thursday</p>
+            </div>
+
+            <div class="secondTempBody">
+              <img id="image2" src="./weather image/imgi_2_116.png" alt="">
+              <h1 id="temp_second_day">35.9°C</h1>
+              <h2 id="temp_second_day_2">28.3°C</h2>
+              <p id="text_2">Sunny</p>
+            </div>
+
+
+
+
+          </div>
+
+          <div class="thirdTemp col-md-4">
+              <div class="thirdTempHeader">
+              <p id="thirdDay">Friday</p>
+            </div>
+
+            <div class="thirdTempBody">
+              <img id="image3" src="./weather image/imgi_2_116.png" alt="">
+              <h1 id="third_temp">37°C</h1>
+              <h2 id="third_temp_2">37°C</h2>
+              <p id="text_3">Sunny</p>
+            </div>
+
+
+
+
+          </div>
+
+
+
+        </div>
+      </div>
+    </section>
+
+
+    <section class="footer">
+
+      <div class="container-lg">
+
+        <div class="content">
+
+      <div class="up-input w-100">
+          <input
+            id="city"
+            class="w-75 d-block"
+            type="text"
+            placeholder="Enter Your Email Please...." />
+          <button>Subscribe</button>
+        </div>
+
+        <div class="social-media">
+          <a href=""><i class="ri-facebook-circle-fill"></i></i></a>
+          <a href=""><i class="ri-twitter-fill"></i></a>
+          <a href=""><i class="ri-google-fill"></i></a>
+          <a href=""><i class="ri-behance-line"></i></a>
+        </div>
+
+</div>
+
+<p class="mt-4 text-white">&copy; CopyRight By Mohamed Abdelaziem Elsayed</p>
+
+      </div>
+
+
+
+    </section>
+
+    <script src="main.js"></script>
+  </body>
+</html>
